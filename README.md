@@ -1,1 +1,0 @@
-# Tableau-ile-G-sterge-Paneli-Tasar-m-
